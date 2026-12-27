@@ -1,4 +1,4 @@
-FROM php:8.1-apache
+FROM php:8.6-apache@sha256:e3165d36189834070b41574d388dbd831cc5ecfefe0e925e2bcc49dfdf42fca5
 
 ARG env
 RUN test -n "$env"
